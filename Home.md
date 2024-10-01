@@ -43,7 +43,7 @@ Writing 'CiV' is a decent compromise, since Slavic langs rarely exhibit signs of
 
 Rectangular 6-vowel system is present across major branches and families in:
 - **Indo-Aryan**: Sinhala
-- **Slavic**: Slovak and probably Czech
+- **Slavic**: Slovak
 - **Indo-Iranian**: Iranian, Dari, Tajik
 
 Rectangular 7-vowel system that distinguishes *one* unrounded central or back vowel, {Y} or {Ⳟ}:
@@ -60,10 +60,8 @@ Rectangular 8-vowel system that distinguishes *both* rounded front vowels, {Ʉ} 
 
 Rectangular 8-vowel system that distinguishes *both* unrounded central or back vowels, {Y} & {Ⳟ}:
 - **Indo-Aryan**: Kashmiri
-- **Korean**: For some speakers
 
 Rectangular 9-vowel system that distinguishes *both* rounded front vowels {Ʉ} & {Ɵ}, and *one* unrounded central or back vowel, {Y} or {Ⳟ}:
-- **Slavic**: Russian, arguably, and probably Belarusian
 - **Turkic**: All but Uzbek
 - **Uralic**: Estonian, Mari, Udmurt, Moksha
 
@@ -83,7 +81,7 @@ Triangular 5-vowel system is probably the most common vowel system. Across major
 
 Triangular 6-vowel system that distinguishes *one* unrounded central or back vowel, {Y} or {Ⳟ}:
 - **Sinitic**: Hokkien, Teochew, Hakka
-- **Slavic**: Polish, Ukrainian, Bulgarian
+- **Slavic**: Russian, Polish, Ukrainian, Bulgarian, Belorussian
 - **Austronesian**: Javanese, Madurese
 - **Dravidian**: Malayalam, Kodava, Tulu
 - **Kra-Dai**: Zhuang, Bouyei
@@ -104,7 +102,6 @@ Triangular 7-vowel system that distinguishes *both* the near-close {E} & {O} and
 Triangular 7-vowel system that distinguishes *both* unrounded central or back vowels, {Y} & {Ⳟ}
 - **Romance**: Romanian
 - **Austronesian**: Sundanese
-- **Korean**: For some speakers
 - **Tibeto-Burman**: Nyishi
 - **Indo-Iranian**: Wakhi
 - **Saharan**: Kanuri
@@ -112,6 +109,7 @@ Triangular 7-vowel system that distinguishes *both* unrounded central or back vo
 
 Triangular 8-vowel system that distinguishes *both* the near-close {E} & {O} and the near-open {Ɛ} & {Ɔ} vowels, and *one* unrounded central or back vowel, {Y} or {Ⳟ}:
 - **Austroasiatic**: Santali
+- **Koreanic**: Korean
 - **Tibeto-Burman**: Burmese
 - **West-African**: Ewe, Wolof
 
@@ -132,6 +130,7 @@ Rare outside of NW-Caucasian and marginal Chadic languages. Often compensated wi
 **French** is cursed
 
 **Khmer** has 10 base vowels.
+
 | French        | Front   | Back  | --- | Khmer         | Central | Front | Central |
 | :---          | :---:   | :---: | --- | :---          | :---:   | :---: | :---:   |
 | **Closed**    | I \| Ʉ  |   U   | --- | **Closed**    |    I    |   Y   |    U    |
