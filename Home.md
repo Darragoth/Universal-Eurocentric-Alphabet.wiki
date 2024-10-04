@@ -11,7 +11,7 @@ The official IPA (International Phonetics Association) symbols are useful for ac
 - The sounds represented by each letter are the initial sounds of the things they depict, using the acrophonic principle.
 
 ## Vowels
-The vowel systems of practically all languages can be described with three principal categories: rectangular, triangular, and vertical. {Ʉ} & {Ɵ} occur often as pairs. Same is often true for {Y} & {Ⳟ} and {Ɛ} & {Ɔ}. Extremely rarely does one language distinguish both pairs, {Ʉ} & {Ɵ} and {Ɛ} & {Ɔ}, while {Y} & {Ⳟ} seem to occur unpredictably across all language families.
+The vowel systems of practically all languages can be described with three principal categories: rectangular, triangular, and vertical. {Ʉ} & {Ɵ} occur often as a pair. Same is often true for {Y} & {Ⳟ} and {Ɛ} & {Ɔ}. Extremely rarely does one language distinguish both pairs, {Ʉ} & {Ɵ} and {Ɛ} & {Ɔ}, while {Y} & {Ⳟ} seem to occur unpredictably across all language families.
 
 | Rectangular   | Front    | Back     | --- | Triangular    | Front | Central | Back  | --- | Vertical      | Central |
 | :---          | :---:    | :---:    | --- | :---          | :---: | :---:   | :---: | --- | :---          | :---:   |
@@ -40,7 +40,7 @@ Not all **Koreans** distinguish ㅔ[e] from ㅐ[ɛ], latter of which is often, n
 | will    | volja   | volja    | vůle   | vôľa    | wola     | воля      | воля    | воля       | воля      | воља    | волја      |          |
 | IPA     | voʎæ    | voʎæ     | vu:le  | vʊoʎæ   | vola     | voʎæ      | voʎæ    | voʎæ       | voʎæ      | voʎæ    | volja      | [ä]➝[æ] |
 
-Writing 'CiV' is a decent compromise, since Slavic langs rarely exhibit signs of diphthongs beyond [Vj] like [aj] or [oj]. Transcribing the palatalization with front vowel letters, however, would be not only phonemically more accurate but also more efficient requiring only two inputs in 'ÇV' syllables like [ɲæ] instead of three, {ɴʌ} instead of 'nia' - or 'nja' for that matter, which also introduces ambivalence in placing the syllable break for example in 'melon', which is approximately [di.ɲa] across South Slavic languages, a likely interpretation by non-native speakers is [din.ja], if written 'dinja'. Of course, phonetically the most accurate transcription of palatalization would add an appendix to the consonant such as in {̡ɴ}, which would, again, require three inputs in 'ÇV' syllables such as [ɲæ]: {ɴ} & {̡◌} & {ᴀ} = {̡ɴᴀ}.
+Writing 'CiV' is a decent compromise, since Slavic langs rarely exhibit signs of diphthongs beyond [Vj] like [aj] or [oj]. Transcribing the palatalization with front vowel letters, however, would be not only phonemically more accurate but also more efficient requiring only two inputs in [ÇV] syllables like [ɲæ] instead of three, {ɴʌ} instead of 'nia' - or 'nja' for that matter. Writing 'nja' introduces ambivalence in placing the syllable break for example in 'melon', which is approximately /di.ɲa/ across South Slavic languages. A likely interpretation by non-native speakers is /din.ja/, if written 'dinja'. Of course, phonetically the most accurate transcription of palatalization would alter the consonant grapheme, for example, by adding an appendix to the consonant such as in {̡ɴ}, which would, again, require three inputs (UNLESS!) in [ÇV] syllables such as [ɲæ]: {ɴ} & {̡◌} & {ᴀ} = {̡ɴᴀ}.
 
 Rectangular 6-vowel system is present across major branches and families in:
 - **Indo-Aryan**: Sinhala
