@@ -25,23 +25,6 @@ The vowel systems of practically all languages can be described with three princ
 #### Rectangular vowel system
 **Rectangular vowel systems** (I, E, Ʌ, A, O, U) are common across the entire continent of Eurasia: Germanic, Uralic, Turkic, Indo-Iranian, Tibetic, Wu, many NE-Caucasian languages and Sinhala. Possibly true also for some Ethio-Semitic languages and Slovak depending on analysis.
 
-**Ge'ez**, one of the oldest written languages in the Horn of Africa, though today only used as the main liturgical language in some Ethiopian and Eritrean churches, had the rectangular 7-vowel system with a central vowel {Y} [ɨ]. This fact is reflected to this day in the romanization of Ethio-Semitic languages in the transcription of {Ʌ} with 'Ä', whose pronunciation today ranges from [æ] to [ɐ].
-
-Not all **Koreans** distinguish ㅔ[e] from ㅐ[ɛ], latter of which is often, notably, romanized as 'ae'. Indeed, the phonemes seem to be in a process of merging.
-
-**Slavs** stand at a precipice. Arguably, palatalization tends to front the subsequent central vowel [ä]➝[æ] and back vowels, [o]➝[ɵ], [u]➝[ʉ], [ɨ]➝[i]. The Polish solved this by writing 'CiV' such as 'niania' [nʲænʲæ], 'siostra' [sʲɵstra], and 'dniu' [dnʲʉ]. Russians took an opposite approach using the Cyrillic script and embedded the process of palatalizing the preceding consonant into five letters, Я [ʲæ], Ё [ʲɵ], Ю [ʲʉ], Е [ʲe], И [ʲi] such as 'няня' [nʲænʲæ], 'сёстра' [sʲɵstra], and 'дню' [dnʲʉ]. Ukrainians, Belarusians, and Bulgarians took a similar approach. These five languages also distinguish a central vowel {Y} [ɨ], which is transcribed in Latin with 'y'. Interestingly, Slovaks transcribe [æ] with 'Ä'. The rest of Slavs have dedicated letters for the 3 or 4 palatals.
-
-| English | Slovene | Croatian | Czech  | Slovak  | Polish   | Ukrainian | Russian | Belarusian | Bulgarian | Serbian | Macedonian |          |
-| :---    | :---:   | :---:    | :---:  | :---:   | :---:    | :---:     | :---:   | :---:      | :---:     | :---:   | :---:      | :---     |
-| smell   | *vonj*  | njuh     | ňuch   | ňuch    | *węch*   | нюх       | нюх     | нюх        | нюх       | њух     | *мирис*    |          |
-| IPA     | *voɲ*   | ɲʉx      | ɲʉx    | ɲʉx     | *vew̃x*   | ɲʉx       | ɲʉx     | ɲʉx        | ɲʉx       | ɲʉx     | *miris*    | [u]➝[ʉ] |
-| aunt    | tetka   | tetka    | tetka  | tetka   | ciocka   | тітка     | тётка   | цётка      | тетка     | тетка   | тетка      |          |
-| IPA     | tetka   | tetka    | tetka  | tetka   | t͡sʲɵt͡ska | tʲitka    | tʲɵtka  | t͡sʲɵtka    | tetka     | tetka   | tetka      | [o]➝[ɵ] |
-| will    | volja   | volja    | vůle   | vôľa    | wola     | воля      | воля    | воля       | воля      | воља    | волја      |          |
-| IPA     | voʎæ    | voʎæ     | vu:le  | vʊoʎæ   | vola     | voʎæ      | voʎæ    | voʎæ       | voʎæ      | voʎæ    | volja      | [ä]➝[æ] |
-
-Writing 'CiV' is a decent compromise, since Slavic langs rarely exhibit signs of diphthongs beyond [Vj] like [aj] or [oj]. Transcribing the palatalization with front vowel letters, however, would be not only phonemically more accurate but also more efficient requiring only two inputs in [ÇV] syllables like [ɲæ] instead of three, {ɴʌ} instead of 'nia' - or 'nja' for that matter. Writing 'nja' introduces ambivalence in placing the syllable break for example in 'melon', which is approximately /di.ɲa/ across South Slavic languages. A likely interpretation by non-native speakers is /din.ja/, if written 'dinja'. Of course, phonetically the most accurate transcription of palatalization would alter the consonant grapheme, for example, by adding an appendix to the consonant such as in {̡ɴ}, which would, again, require three inputs (UNLESS!) in [ÇV] syllables such as [ɲæ]: {ɴ} & {̡◌} & {ᴀ} = {̡ɴᴀ}.
-
 Rectangular 6-vowel system is present across major branches and families in:
 - **Indo-Aryan**: Sinhala
 - **Slavic**: Slovak
@@ -64,13 +47,13 @@ Rectangular 8-vowel system that distinguishes *both* unrounded central or back v
 
 Rectangular 9-vowel system that distinguishes *both* rounded front vowels {Ʉ} & {Ɵ}, and *one* unrounded central or back vowel, {Y} or {Ⳟ}:
 - **Turkic**: All but Uzbek
-- **Uralic**: Estonian, Mari, Udmurt, Moksha
+- **Uralic**: Estonian, Mari, Moksha
 
 Rectangular 10-vowel system that distinguishes *both* rounded front vowels {Ʉ} & {Ɵ}, and *both* unrounded central or back vowels, {Y} & {Ⳟ}:
 - **Sinitic**: Wu languages (Shanghainese, Suzhounese, Wengzhounese)
 
 #### Triangular vowel system
-**Triangular vowel systems** (I, E, A, O, U) dominate among Romance, Slavic, Paleo-Balkan, Austronesian, South-East Asian, African, Indo-Aryan, Dravidian and Native American languages:
+**Triangular vowel systems** (I, E, A, O, U) dominate among Romance, Slavic, Paleo-Balkan, Austronesian, South-East Asian, African, Indo-Aryan, Dravidian, Japonic, Koreanic, and Native American languages:
 
 **Arabic and Berberic** languages distinguish only three vowels: I, A, U, which have a wide range of allophones.
 
@@ -128,7 +111,8 @@ Triangular vowel systems that distinguish a rounded close front vowel, {Ʉ}:
 
 #### Vertical vowel system
 Rare outside of NW-Caucasian and marginal Chadic languages. Often compensated with strong labialization and/or palatalization. Front and back vowels occur as allophones.
-#### Other vowel systems
+
+#### Unclassified vowel systems and some problematic features
 **French** is cursed
 
 **Khmer** has 10 base vowels.
@@ -140,6 +124,23 @@ Rare outside of NW-Caucasian and marginal Chadic languages. Often compensated wi
 | **Mid**       |         |       | --- | **Mid**       |         |   Ⳟ   |         |
 | **Open-mid**  |   Ɛ     |   Ɔ   | --- | **Open-mid**  |    Ɛ    |       |    Ɔ    |
 | **Open**      |   Ʌ     |   A   | --- | **Open**      |    A    |       |    Ʌ    |
+
+**Ge'ez**, one of the oldest written languages in the Horn of Africa, though today only used as the main liturgical language in some Ethiopian and Eritrean churches, had the rectangular 7-vowel system with a central vowel {Y} [ɨ]. This fact is reflected to this day in the romanization of Ethio-Semitic languages in the transcription of {Ʌ} with 'Ä', whose pronunciation today ranges from [æ] to [ɐ].
+
+Not all **Koreans** distinguish ㅔ[e] from ㅐ[ɛ], latter of which is often, notably, romanized as 'ae'. Indeed, the phonemes seem to be in a process of merging.
+
+**Slavs** stand at a precipice. Arguably, palatalization tends to front the subsequent central vowel [ä]➝[æ] and back vowels, [o]➝[ɵ], [u]➝[ʉ], [ɨ]➝[i]. The Polish solved this by writing 'CiV' such as 'niania' [nʲænʲæ], 'siostra' [sʲɵstrɑ], and 'dniu' [dnʲʉ]. Russians took an opposite approach using the Cyrillic script and embedded the process of palatalizing the preceding consonant into five letters, Я [ʲæ], Ё [ʲɵ], Ю [ʲʉ], Е [ʲe], И [ʲi] such as 'няня' [nʲænʲæ], 'сёстра' [sʲɵstrɑ], and 'дню' [dnʲʉ]. Ukrainians, Belarusians, and Bulgarians took a similar approach. These five languages also distinguish a central vowel {Y} [ɨ], which is transcribed in Latin with 'y'. Interestingly, Slovaks transcribe [æ] with 'Ä'. The rest of Slavs have dedicated letters for the 3 or 4 palatals.
+
+| English | Slovene | Croatian | Czech  | Slovak  | Polish   | Ukrainian | Russian | Belarusian | Bulgarian | Serbian | Macedonian |          |
+| :---    | :---:   | :---:    | :---:  | :---:   | :---:    | :---:     | :---:   | :---:      | :---:     | :---:   | :---:      | :---     |
+| smell   | *vonj*  | njuh     | ňuch   | ňuch    | *węch*   | нюх       | нюх     | нюх        | нюх       | њух     | *мирис*    |          |
+| IPA     | *voɲ*   | ɲʉx      | ɲʉx    | ɲʉx     | *vew̃x*   | ɲʉx       | ɲʉx     | ɲʉx        | ɲʉx       | ɲʉx     | *miris*    | [u]➝[ʉ] |
+| aunt    | tetka   | tetka    | tetka  | tetka   | ciocka   | тітка     | тётка   | цётка      | тетка     | тетка   | тетка      |          |
+| IPA     | tetka   | tetka    | tetka  | tetka   | t͡sʲɵt͡ska | tʲitka    | tʲɵtka  | t͡sʲɵtka    | tetka     | tetka   | tetka      | [o]➝[ɵ] |
+| will    | volja   | volja    | vůle   | vôľa    | wola     | воля      | воля    | воля       | воля      | воља    | волја      |          |
+| IPA     | voʎæ    | voʎæ     | vu:le  | vʊoʎæ   | vola     | voʎæ      | voʎæ    | voʎæ       | voʎæ      | voʎæ    | volja      | [ä]➝[æ] |
+
+Writing 'CiV' is a decent compromise, since Slavic langs rarely exhibit signs of diphthongs beyond [Vj] like [aj] or [oj]. Transcribing the palatalization with front vowel letters, however, would be not only phonemically more accurate but also more efficient requiring only two inputs in [ÇV] syllables like [ɲæ] instead of three, {ɴʌ} instead of 'nia' - or 'nja' for that matter. Writing 'nja' introduces ambivalence in placing the syllable break for example in 'melon', which is approximately /di.ɲa/ across South Slavic languages. A likely interpretation by non-native speakers is /din.ja/, if written 'dinja'. Of course, phonetically the most accurate transcription of palatalization would alter the consonant grapheme, for example, by adding an appendix to the consonant such as in {̡ɴ}, which would, again, require three inputs (UNLESS!) in [ÇV] syllables such as [ɲæ]: {ɴ} & {̡◌} & {ᴀ} = {̡ɴᴀ}.
 
 ### Transphonologization
 Diacritics representing [nasalization](https://en.wikipedia.org/wiki/Nasalization), [tone](https://en.wikipedia.org/wiki/Tone_(linguistics)), and [stress](https://en.wikipedia.org/wiki/Stress_(linguistics))/[pitch](https://en.wikipedia.org/wiki/Pitch-accent_language) typeable with the upper modifier key (◌̣̌≀): ◌̰̃, ◌̭̌ (toggle) and ◌̣̇, respectively. On keyboard, tone diacritics have a toggleable priority, since they share the horizontal numerical keys with numbers. Nasalization and stress/pitch are binary features (on or off). At least one of these three features is phonemic in about half of the world's langs. Depending on the selected language one of these features is configured to first priority for the modifier key: Tone toggle for Mandarin, nasalisation for Hindi, and stress/pitch for Russian (should they care to mark it since it's phonemic) for example. One grapheme box (the space a symbol occupies on a row) fits two diacritics, one above and one below. Trying to fit any more will begin problems with rendering.
