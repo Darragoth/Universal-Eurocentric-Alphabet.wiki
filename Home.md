@@ -33,14 +33,13 @@ Rectangular 6-vowel system is present across major branches and families in:
 Rectangular 7-vowel system that distinguishes *one* unrounded central or back vowel, {Y} or {Ⳟ}:
 - **Indo-Iranian**: Pashto, Ossetian
 - **Tibeto-Burman**: Loloish
-- **Ethio-Semitic**: Amharic, Tigrinya
 - **Hmong-Mien**: Iu Mien
 
 Rectangular 8-vowel system that distinguishes *both* rounded front vowels, {Ʉ} & {Ɵ}:
 - **Germanic**: All but the Dutch
 - **Tibeto-Burman**: Tibetan, Dzongkha
 - **Uralic**: Hungarian, Finnish
-- **NW-Caucasian**: Chechen, Ingush
+- **NE-Caucasian**: Chechen, Ingush
 
 Rectangular 8-vowel system that distinguishes *both* unrounded central or back vowels, {Y} & {Ⳟ}:
 - **Indo-Aryan**: Kashmiri
@@ -127,9 +126,9 @@ Rare outside of NW-Caucasian and marginal Chadic languages. Often compensated wi
 
 **Ge'ez**, one of the oldest written languages in the Horn of Africa, though today only used as the main liturgical language in some Ethiopian and Eritrean churches, had the rectangular 7-vowel system with a central vowel {Y} [ɨ]. This fact is reflected to this day in the romanization of Ethio-Semitic languages in the transcription of {Ʌ} with 'Ä', whose pronunciation today ranges from [æ] to [ɐ].
 
-Not all **Koreans** distinguish ㅔ[e] from ㅐ[ɛ], latter of which is often, notably, romanized as 'ae'. Indeed, the phonemes seem to be in a process of merging.
+Not all **Koreans** distinguish 'ㅔ' [e] from 'ㅐ' [ɛ], such as, notably, the distinguished news anchor Ri Chun-hee and Kim Jong-un. Meanwhile, 'ㅓ' has gained some rounding among younger Koreans. Maintaining graphic harmony, 'ㅓ' is transcribed with {Ɔ}, while 'ㅐ' is transcribed with {Ɛ}.
 
-**Slavs** stand at a precipice. Arguably, palatalization tends to front the subsequent central vowel [ä]➝[æ] and back vowels, [o]➝[ɵ], [u]➝[ʉ], [ɨ]➝[i]. The Polish solved this by writing 'CiV' such as 'niania' [nʲænʲæ], 'siostra' [sʲɵstrɑ], and 'dniu' [dnʲʉ]. Russians took an opposite approach using the Cyrillic script and embedded the process of palatalizing the preceding consonant into five letters, Я [ʲæ], Ё [ʲɵ], Ю [ʲʉ], Е [ʲe], И [ʲi] such as 'няня' [nʲænʲæ], 'сёстра' [sʲɵstrɑ], and 'дню' [dnʲʉ]. Ukrainians, Belarusians, and Bulgarians took a similar approach. These five languages also distinguish a central vowel {Y} [ɨ], which is transcribed in Latin with 'y'. Interestingly, Slovaks transcribe [æ] with 'Ä'. The rest of Slavs have dedicated letters for the 3 or 4 palatals.
+**Slavs** stand at a precipice. Arguably, palatalization tends to front the subsequent central vowel [ä]➝[æ] and back vowels, [o]➝[ɵ], [u]➝[ʉ], [ɨ]➝[i]. The Polish solved this by writing 'CiV' such as 'niania' [nʲænʲæ], 'siostra' [sʲɵstrɑ], and 'dniu' [dnʲʉ]. Russians took an opposite approach using the Cyrillic script and embedded the process of palatalizing the preceding consonant into five letters, Я [ʲæ], Ё [ʲɵ], Ю [ʲʉ], Е [ʲe], И [ʲi] such as 'няня' [nʲænʲæ], 'сёстра' [sʲɵstrɑ], and 'дню' [dnʲʉ]. Ukrainians, Belarusians, and Bulgarians took a similar approach. These five languages also distinguish a close central unrounded vowel {Y} [ɨ], which is transcribed in Latin with 'y'. Interestingly, Slovaks transcribe [æ] with 'Ä'. The rest of Slavs have dedicated letters for the 3 or 4 palatals.
 
 | English | Slovene | Croatian | Czech  | Slovak  | Polish   | Ukrainian | Russian | Belarusian | Bulgarian | Serbian | Macedonian |          |
 | :---    | :---:   | :---:    | :---:  | :---:   | :---:    | :---:     | :---:   | :---:      | :---:     | :---:   | :---:      | :---     |
