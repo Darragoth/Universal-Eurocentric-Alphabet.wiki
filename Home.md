@@ -260,4 +260,4 @@ Vsı ̡ʟᴜᴅı ʀoᴅᴇᴛ sᴇ svoʙoᴅɴı ı ʀᴀvɴı v ᴅosᴛoᴊɴ
 
 [The Map](https://www.google.com/maps/d/viewer?hl=fi&mid=1bwVF83mYLI8nQO9N-99FfQoBWDlmaaE&ll=18.001273675835744%2C0&z=1)
 ## Keyboard Configuration
-![Keyboard Layout for ISO 105](universal-eurocentric-alphabet---jwerch-0-72.png)
+![Keyboard Layout for ISO 105](Jwerch Keyboard Configuration.png)
