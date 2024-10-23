@@ -88,6 +88,7 @@ Triangular 7-vowel system that distinguishes *both* unrounded central or back vo
 - **Austronesian**: Sundanese
 - **Tibeto-Burman**: Nyishi
 - **Indo-Iranian**: Wakhi
+- **Ethio-Semitic**: Amharic, Tigrinya
 - **Saharan**: Kanuri
 - **Oto-Manguean**: Otomi
 
@@ -124,11 +125,11 @@ Rare outside of NW-Caucasian and marginal Chadic languages. Often compensated wi
 | **Open-mid**  |   Ɛ     |   Ɔ   | --- | **Open-mid**  |    Ɛ    |       |    Ɔ    |
 | **Open**      |   Ʌ     |   A   | --- | **Open**      |    A    |       |    Ʌ    |
 
-**Ge'ez**, one of the oldest written languages in the Horn of Africa, though today only used as the main liturgical language in some Ethiopian and Eritrean churches, had the rectangular 7-vowel system with a central vowel {Y} [ɨ]. This fact is reflected to this day in the romanization of Ethio-Semitic languages in the transcription of {Ʌ} with 'Ä', whose pronunciation today ranges from [æ] to [ɐ].
+**Ge'ez**, one of the oldest written languages in the Horn of Africa, though today only used as the main liturgical language in some Ethiopian and Eritrean churches, had the rectangular 7-vowel system with a central vowel {Y} [ɨ]. This fact is reflected to this day in the romanization of Ethio-Semitic languages in the transcription of {Ʌ} with (Ä), whose pronunciation today ranges from [æ] to [ɐ].
 
-Not all **Koreans** distinguish 'ㅔ' [e] from 'ㅐ' [ɛ], such as, notably, the distinguished news anchor Ri Chun-hee and Kim Jong-un. Meanwhile, 'ㅓ' has gained some rounding among younger Koreans. Maintaining graphic harmony, 'ㅓ' is transcribed with {Ɔ}, while 'ㅐ' is transcribed with {Ɛ}.
+Not all **Koreans** distinguish ㅔ [e] from ㅐ [ɛ], such as, notably, the distinguished news anchor Ri Chun-hee and Kim Jong-un. Meanwhile, ㅓ has gained some rounding among younger Koreans. Maintaining graphic harmony, ㅓ is transcribed with {Ɔ}, while ㅐ is transcribed with {Ɛ}.
 
-**Slavs** stand at a precipice. Arguably, palatalization tends to front the subsequent central vowel [ä]➝[æ] and back vowels, [o]➝[ɵ], [u]➝[ʉ], [ɨ]➝[i]. The Polish solved this by writing 'CiV' such as 'niania' [nʲænʲæ], 'siostra' [sʲɵstrɑ], and 'dniu' [dnʲʉ]. Russians took an opposite approach using the Cyrillic script and embedded the process of palatalizing the preceding consonant into five letters, Я [ʲæ], Ё [ʲɵ], Ю [ʲʉ], Е [ʲe], И [ʲi] such as 'няня' [nʲænʲæ], 'сёстра' [sʲɵstrɑ], and 'дню' [dnʲʉ]. Ukrainians, Belarusians, and Bulgarians took a similar approach. These five languages also distinguish a close central unrounded vowel {Y} [ɨ], which is transcribed in Latin with 'y'. Interestingly, Slovaks transcribe [æ] with 'Ä'. The rest of Slavs have dedicated letters for the 3 or 4 palatals.
+**Slavs** stand at a precipice. Arguably, palatalization tends to front the subsequent central vowel [ä]➝[æ] and back vowels, [o]➝[ɵ], [u]➝[ʉ], [ɨ]➝[i]. The Polish solved this by writing _CiV_ such as _niania_ [nʲænʲæ], _siostra_ [sʲɵstrɑ], and _dniu_ [dnʲʉ]. Russians took an opposite approach using the Cyrillic script and embedded the process of palatalizing the preceding consonant into five letters, Я [ʲæ], Ё [ʲɵ], Ю [ʲʉ], Е [ʲe], И [ʲi] such as _няня_ [nʲænʲæ], _сёстра_ [sʲɵstrɑ], and _дню_ [dnʲʉ]. Ukrainians, Belarusians, and Bulgarians took a similar approach. These five languages also distinguish a close central unrounded vowel {Y} [ɨ], which is transcribed in Latin with (y). Interestingly, Slovaks transcribe [æ] with (Ä). The rest of Slavs have dedicated letters for the 3 or 4 palatals.
 
 | English | Slovene | Croatian | Czech  | Slovak  | Polish   | Ukrainian | Russian | Belarusian | Bulgarian | Serbian | Macedonian |          |
 | :---    | :---:   | :---:    | :---:  | :---:   | :---:    | :---:     | :---:   | :---:      | :---:     | :---:   | :---:      | :---     |
@@ -139,7 +140,7 @@ Not all **Koreans** distinguish 'ㅔ' [e] from 'ㅐ' [ɛ], such as, notably, the
 | will    | volja   | volja    | vůle   | vôľa    | wola     | воля      | воля    | воля       | воля      | воља    | волја      |          |
 | IPA     | voʎæ    | voʎæ     | vu:le  | vʊoʎæ   | vola     | voʎæ      | voʎæ    | voʎæ       | voʎæ      | voʎæ    | volja      | [ä]➝[æ] |
 
-Writing 'CiV' is a decent compromise, since Slavic langs rarely exhibit signs of diphthongs beyond [Vj] like [aj] or [oj]. Transcribing the palatalization with front vowel letters, however, would be not only phonemically more accurate but also more efficient requiring only two inputs in [ÇV] syllables like [ɲæ] instead of three, {ɴʌ} instead of 'nia' - or 'nja' for that matter. Writing 'nja' introduces ambivalence in placing the syllable break for example in 'melon', which is approximately /di.ɲa/ across South Slavic languages. A likely interpretation by non-native speakers is /din.ja/, if written 'dinja'. Of course, phonetically the most accurate transcription of palatalization would alter the consonant grapheme, for example, by adding an appendix to the consonant such as in {̡ɴ}, which would, again, require three inputs (UNLESS!) in [ÇV] syllables such as [ɲæ]: {ɴ} & {̡◌} & {ᴀ} = {̡ɴᴀ}.
+Writing _CiV_ is a decent compromise, since Slavic langs rarely exhibit signs of diphthongs beyond [Vj] like [aj] or [oj]. Transcribing the palatalization with front vowel letters, however, would be not only phonemically more accurate but also more efficient requiring only two inputs in [ÇV] syllables like [ɲæ] instead of three, {ɴʌ} instead of _nia_ – or _nja_ for that matter. Writing _nja_ introduces ambivalence in placing the syllable break for example in _melon_, which is approximately /di.ɲa/ across South Slavic languages. A likely interpretation by non-native speakers is /din.ja/, if written _dinja_. Of course, phonetically the most accurate transcription of palatalization would alter the consonant grapheme, for example, by adding an appendix to the consonant such as in {̡ɴ}, which would, again, require three inputs in [ÇV] syllables such as [ɲæ]: {ɴ} + {̡◌} + {ᴀ} = {̡ɴᴀ}. Unless, the five Blue Keys (See "Keyboard") are configured such as to output the desired vowel and add the palatalization appendix to the preceding consonant. This would require only two inputs in [ÇV] syllables such as [ɲæ]: {ɴ} + {̡◌ᴀ} = {̡ɴᴀ}.
 
 ### Transphonologization
 Diacritics representing [nasalization](https://en.wikipedia.org/wiki/Nasalization), [tone](https://en.wikipedia.org/wiki/Tone_(linguistics)), and [stress](https://en.wikipedia.org/wiki/Stress_(linguistics))/[pitch](https://en.wikipedia.org/wiki/Pitch-accent_language) typeable with the upper modifier key (◌̣̌≀): ◌̰̃, ◌̭̌ (toggle) and ◌̣̇, respectively. On keyboard, tone diacritics have a toggleable priority, since they share the horizontal numerical keys with numbers. Nasalization and stress/pitch are binary features (on or off). At least one of these three features is phonemic in about half of the world's langs. Depending on the selected language one of these features is configured to first priority for the modifier key: Tone toggle for Mandarin, nasalisation for Hindi, and stress/pitch for Russian (should they care to mark it since it's phonemic) for example. One grapheme box (the space a symbol occupies on a row) fits two diacritics, one above and one below. Trying to fit any more will begin problems with rendering.
@@ -157,7 +158,7 @@ Occurs everywhere except where white people live. Usually between 3 to 6 inheren
 #### Stress & Pitch accent [•]
 Very common, perhaps universal. Phonemic status not always certain. The French always stress the last syllable, while Finns always stress the first one. Slavs except for the Czech decided that stress would be phonemic and unpredictable. Even English has minimal pairs separated only by stress, compare for example: insight/incite, prȯject/projėct, desert/dessert, ȯbject/objėct, prėsent/presėnt. Denoted with a dot above {◌̇} or below {◌̣}.
 ### Extra vowels, {Ұ} & [Э}
-A few langs like Acehnese, Dan (Mande), and Nasu (Loloish) distinguish *four* unrounded back vowels: Y [ɯ], Ұ [ɤ], ⵎ [ʌ], A [ä]. French *might* distinguish two rounded front vowels in addition to 'u' [y] {Ʉ}: j**eu**ne [ʒœn] (young) vs. j**eû**ne [ʒøn] (fast, verb), which could be denoted {Ɵ} [ø] & {Э} [œ]. Could be the only one of its kind or just French shenanigans.
+A few langs like Acehnese, Dan (Mande), and Nasu (Loloish) distinguish *four* unrounded back vowels: Y [ɯ], Ұ [ɤ], ⵎ [ʌ], A [ä]. French *might* distinguish two rounded front vowels in addition to (u) [y] {Ʉ}: _j**eu**ne_ [ʒœn] (young) vs. _j**eû**ne_ [ʒøn] (fast, verb), which could be denoted {Ɵ} [ø] & {Э} [œ]. Could be the only one of its kind or just French shenanigans.
 ## Consonants
 ### Consonant Chart
 ![Consonant chart](Consonants_25-8-2024.jpeg)
@@ -176,15 +177,15 @@ Common among Native American, Semitic, Berberic, Iranian, Turkic, Caucasian, Tun
 
 **Dental consonants**: a few langs distinguish [n],[t],[d] at two adjacent places of articulation, dental and alveolar: [Ꞥ}, {Ŧ}, {Ð} <=> {N}, {T}, {D}, respectively. In comparison, phonemic distinction of the non-sibilant dental fricatives [θ] & [ð] is much more common, hence the dedicated symbols, {Ⴌ} & {Ƌ}.
 
-**Lateral alveolar fricatives, Ꞩ [ɬ] & Ƶ [ɮ]**: Common among Bantoid, Tibeto-Burman, Zhuang, Hmongic, Native American, Caucasian langs and Welsh.
+**Lateral alveolar fricatives, {Ꞩ} [ɬ] & {Ƶ} [ɮ]**: Common among Bantoid, Tibeto-Burman, Zhuang, Hmongic, Native American, Caucasian langs and Welsh.
 
-**Lateral velar/uvular approximant [ʟ] or velarized alveolar approximant [ɫ], ᖶ**: Somewhat rare excluding allophony e.g. before back vowels. Present in Kurdish, Albanian, Papuan langs, Berberic, and maybe Turkish.
+**Lateral velar/uvular approximant [ʟ] or velarized alveolar approximant [ɫ], {ᖶ}**: Somewhat rare excluding allophony e.g. before back vowels. Present in Kurdish, Albanian, Papuan langs, Berberic, and maybe Turkish.
 
-**Voiceless alveolar trill, ᖉ [r̥]**: a rare gem. Present in Tibetan, Chechen, Ingush, Welsh, Moksha, and possibly Icelandic.
+**Voiceless alveolar trill, {ᖉ} [r̥]**: a rare gem. Present in Tibetan, Chechen, Ingush, Welsh, Moksha, and possibly Icelandic.
 
-**Bilabial Ⴔ [ɸ] & Ƃ [β] vs labiodental F [f] & B [v] fricatives**: common allophones. The largest language by native speakers to contrast the two pairs is Ewe at 4 mil (2021).
+**Bilabial {Ⴔ} [ɸ] & {Ƃ} [β] vs labiodental {F} [f] & {B} [v] fricatives**: common allophones. The largest language by native speakers to contrast the two pairs is Ewe at 4 mil (2021).
 
-**Labial trills, Γ [ʙ̥] & Ɐ [ʙ]**: extremely rare. Present in some Native American, Oceanic, Bantoid, Papuan, and Tibeto-Burman langs.
+**Labial trills, {Γ} [ʙ̥] & {Ɐ} [ʙ]**: extremely rare. Present in some Native American, Oceanic, Bantoid, Papuan, and Tibeto-Burman langs.
 
 ## Articulatory Modification
 Most languages exhibit certain geographically distinctive features, which allow a kind of grouping. This becomes evident, when comparing the *places of articulation* (PoA) of their phonemes. Three of them are practically universal: labial, alveolar, and velar. Distinguishing consonants at dental PoA in contrast to its surrounding PoA, labial and alveolar, seems to occur sporadically across language families and regions, which excludes it as a grouping factor. The post-alveolar fricatives, {Ш} [ʃ], {Ж} [ʒ] and affricates {Ч} [tʃ], {ⵖ} [dʒ]  are near universal, hence they have dedicated symbols. Other uvular phonemes than {₭} [q] are rare, although {₭} [q] appears often among different language families. This leaves three distinctive PoA: palatal, retroflex, and epiglottal (see velarization) - analysed below.
