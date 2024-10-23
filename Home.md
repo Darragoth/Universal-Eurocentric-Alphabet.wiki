@@ -256,7 +256,7 @@ Vsi ljudi rodęt sę svobodni i råvni v dostojnosti i pravah. Oni sųt obdarjen
 Vsı ̡ʟᴜᴅı ʀoᴅᴇᴛ sᴇ svoʙoᴅɴı ı ʀᴀvɴı v ᴅosᴛoᴊɴosᴛı ı ᴘʀᴀvᴀx. Oɴı sᴜᴛ oʙᴅᴀʀᴊᴇɴı ʀᴀzᴜᴍoᴍ ı svıᴇsᴛᴊᴜ ı ıᴍᴀᴊᴜᴛ ᴘosᴛᴜᴘᴀᴛı ᴊᴇᴅıɴ κ ᴅʀᴜԍoᴍᴜ v ᴅᴜxᴜ ʙʀᴀcᴛvᴀ.
 (Iz Uɴıvᴇʀsᴀʟɴoᴊ Dᴇκʟᴀʀᴀcıᴊᴇ Pʀᴀv Чʟovıᴇκᴀ, чʟᴇɴoκ 1)
 ## Phonetic Super Families
-![Language families and major branches]()
+![Language families and major branches](https://github.com/Darragoth/Universal-Eurocentric-Alphabet/blob/cd54e967256e0a3002097280a57c8fb818e9b0d4/Language%20families%20and%20major%20branches.jpeg)
 
 [The Map](https://www.google.com/maps/d/viewer?hl=fi&mid=1bwVF83mYLI8nQO9N-99FfQoBWDlmaaE&ll=18.001273675835744%2C0&z=1)
 ## Keyboard Configuration
