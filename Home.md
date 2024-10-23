@@ -122,7 +122,7 @@ Rare outside of NW-Caucasian and marginal Chadic languages. Often compensated wi
 | **Closed**    | I \| Ʉ  |   U   | --- | **Closed**    |    I    |   Y   |    U    |
 | **Close-mid** | E \| Ɵ  |   O   | --- | **Close-mid** |    E    |       |    O    |
 | **Mid**       |         |       | --- | **Mid**       |         |   Ⳟ   |         |
-| **Open-mid**  |   Ɛ     |   Ɔ   | --- | **Open-mid**  |    Ɛ    |       |    Ɔ    |
+| **Open-mid**  | Ɛ \| Э  |   Ɔ   | --- | **Open-mid**  |    Ɛ    |       |    Ɔ    |
 | **Open**      |   Ʌ     |   A   | --- | **Open**      |    A    |       |    Ʌ    |
 
 **Ge'ez**, one of the oldest written languages in the Horn of Africa, though today only used as the main liturgical language in some Ethiopian and Eritrean churches, had the rectangular 7-vowel system with a central vowel {Y} [ɨ]. This fact is reflected to this day in the romanization of Ethio-Semitic languages in the transcription of {Ʌ} with (Ä), whose pronunciation today ranges from [æ] to [ɐ].
@@ -143,13 +143,13 @@ Not all **Koreans** distinguish ㅔ [e] from ㅐ [ɛ], such as, notably, the dis
 Writing _CiV_ is a decent compromise, since Slavic langs rarely exhibit signs of diphthongs beyond [Vj] like [aj] or [oj]. Transcribing the palatalization with front vowel letters, however, would be not only phonemically more accurate but also more efficient requiring only two inputs in [ÇV] syllables like [ɲæ] instead of three, {ɴʌ} instead of _nia_ – or _nja_ for that matter. Writing _nja_ introduces ambivalence in placing the syllable break for example in _melon_, which is approximately /di.ɲa/ across South Slavic languages. A likely interpretation by non-native speakers is /din.ja/, if written _dinja_. Of course, phonetically the most accurate transcription of palatalization would alter the consonant grapheme, for example, by adding an appendix to the consonant such as in {̡ɴ}, which would, again, require three inputs in [ÇV] syllables such as [ɲæ]: {ɴ} + {̡◌} + {ᴀ} = {̡ɴᴀ}. Unless, the five Blue Keys (See "Keyboard") are configured such as to output the desired vowel and add the palatalization appendix to the preceding consonant. This would require only two inputs in [ÇV] syllables such as [ɲæ]: {ɴ} + {̡◌ᴀ} = {̡ɴᴀ}.
 
 ### Transphonologization
-Diacritics representing [nasalization](https://en.wikipedia.org/wiki/Nasalization), [tone](https://en.wikipedia.org/wiki/Tone_(linguistics)), and [stress](https://en.wikipedia.org/wiki/Stress_(linguistics))/[pitch](https://en.wikipedia.org/wiki/Pitch-accent_language) typeable with the upper modifier key (◌̣̌≀): ◌̰̃, ◌̭̌ (toggle) and ◌̣̇, respectively. On keyboard, tone diacritics have a toggleable priority, since they share the horizontal numerical keys with numbers. Nasalization and stress/pitch are binary features (on or off). At least one of these three features is phonemic in about half of the world's langs. Depending on the selected language one of these features is configured to first priority for the modifier key: Tone toggle for Mandarin, nasalisation for Hindi, and stress/pitch for Russian (should they care to mark it since it's phonemic) for example. One grapheme box (the space a symbol occupies on a row) fits two diacritics, one above and one below. Trying to fit any more will begin problems with rendering.
+Diacritics representing [nasalization](https://en.wikipedia.org/wiki/Nasalization), [tone](https://en.wikipedia.org/wiki/Tone_(linguistics)), and [stress](https://en.wikipedia.org/wiki/Stress_(linguistics))/[pitch](https://en.wikipedia.org/wiki/Pitch-accent_language) typeable with the upper modifier key (◌̣̌≀): ◌̰̃, ◌̭̌ and ◌̣̇, respectively. On keyboard, tone diacritics have a toggleable priority, since they share the horizontal numerical keys with numbers. Nasalization and stress/pitch are binary features (on or off). At least one of these three features is phonemic in about half of the world's langs. Depending on the selected language one of these features is configured to first priority for the modifier key: Tone toggle for Mandarin, nasalisation for Hindi, and stress/pitch for Russian (should they care to mark it since it's phonemic) for example. One grapheme box (the space a symbol occupies on a row) fits two diacritics, one above and one below. Trying to fit any more will begin problems with rendering.
 #### Nasalization [~]
 Occurs across language families. Usually restricted to vowels. Phonemic in French, Portuguese, Albanian, Wu, Jin, Min Nan, Indo-Aryan, Acehnese, Burmese, Hmong, Tamil, many West-African, and Nilo-Saharan langs. Denoted with a tilde above {◌̃} or below {◌̰}.
 #### Tonality
 Occurs everywhere except where white people live. Usually between 3 to 6 inherent pitch contours. Denoted with:
-- vertical line above {◌̄} for a high tone
-- vertical line below {◌̠} for a low tone
+- macron above {◌̄} for a mid tone
+- superscript bridge {◌͆} for a high tone
 - acute accent {◌́} for a rising tone
 - grave accent {◌̀} for a falling tone
 - caron {◌̌} for a dipping tone
