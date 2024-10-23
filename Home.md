@@ -161,7 +161,7 @@ Very common, perhaps universal. Phonemic status not always certain. The French a
 A few langs like Acehnese, Dan (Mande), and Nasu (Loloish) distinguish *four* unrounded back vowels: Y [ɯ], Ұ [ɤ], ⵎ [ʌ], A [ä]. French *might* distinguish two rounded front vowels in addition to (u) [y] {Ʉ}: _j**eu**ne_ [ʒœn] (young) vs. _j**eû**ne_ [ʒøn] (fast, verb), which could be denoted {Ɵ} [ø] & {Э} [œ]. Could be the only one of its kind or just French shenanigans.
 ## Consonants
 ### Consonant Chart
-![Consonant chart](Consonants_25-8-2024.jpeg)
+![Consonant chart](https://github.com/Darragoth/Universal-Eurocentric-Alphabet/blob/6056262edde26543f204b684137f09ca68f33c2b/Consonants_25-8-2024.jpeg)
 
 {H} and {‒} are unique. {H} is best analyzed as the only voiceless approximant. Other approximants are always voiced. {H} does **not** have an inherent *place* or *manner* of articulation. Some linguists analyze it as a voiceless vowel, whose pronunciation is defined by the surrounding sounds. Similarly, the glottal stop, {‒} [ʔ], is simply a suspension between sounds. Correspondingly, the epiglottal consonants, {H̥} & {Ɨ̥}, have a wide range of articulations even within one language. 
 ### Uncommon phonemes
